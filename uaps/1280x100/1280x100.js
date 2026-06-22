@@ -3,7 +3,7 @@
 var p; // shortcut to reference prototypes
 var lib={};var ss={};var img={};
 lib.ssMetadata = [
-		{name:"1280x100_atlas_1", frames: [[0,337,845,276],[1259,288,99,792],[0,711,663,43],[0,0,1223,335],[0,615,429,94],[847,337,410,274],[1225,0,332,286]]}
+		{name:"1280x100_atlas_1", frames: [[0,0,600,500],[602,0,1280,100],[602,102,1280,100],[602,204,1280,100],[602,306,1280,100],[602,408,1280,100],[0,510,1280,100],[0,612,1280,100],[0,714,1280,100],[0,816,1280,100]]}
 ];
 
 
@@ -27,59 +27,96 @@ lib.ssMetadata = [
 
 
 
-(lib._1280x418DD = function() {
+(lib.GerberCR_0000s_0000_CTAPlate = function() {
 	this.initialize(ss["1280x100_atlas_1"]);
 	this.gotoAndStop(0);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.Bitmap17 = function() {
-	this.initialize(img.Bitmap17);
-}).prototype = p = new cjs.Bitmap();
-p.nominalBounds = new cjs.Rectangle(0,0,2994,83);
-
-
-(lib.Bitmap2 = function() {
+(lib.GerberEvergreen_0001s_0000_Gerber_Standard_White_RedSwoosh_RGB = function() {
 	this.initialize(ss["1280x100_atlas_1"]);
 	this.gotoAndStop(1);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.Bitmap3 = function() {
+(lib.GerberEvergreen_0001s_0000s_0000_MAKEANAPPOINTMENTTODAY = function() {
 	this.initialize(ss["1280x100_atlas_1"]);
 	this.gotoAndStop(2);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.Bitmap4 = function() {
+(lib.GerberEvergreen_0001s_0000s_0001_Rectangle2copy = function() {
 	this.initialize(ss["1280x100_atlas_1"]);
 	this.gotoAndStop(3);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.Bitmap7 = function() {
+(lib.GerberEvergreen_0001s_0000s_0002_Rectangle2 = function() {
 	this.initialize(ss["1280x100_atlas_1"]);
 	this.gotoAndStop(4);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.box = function() {
+(lib.GerberEvergreen_0001s_0000s_0003_atgerbercollisioncom = function() {
 	this.initialize(ss["1280x100_atlas_1"]);
 	this.gotoAndStop(5);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.lid = function() {
+(lib.GerberEvergreen_0001s_0001_OutperformingatEveryTouchpointinCollisionGlass = function() {
 	this.initialize(ss["1280x100_atlas_1"]);
 	this.gotoAndStop(6);
 }).prototype = p = new cjs.Sprite();
 
+
+
+(lib.GerberEvergreen_0001s_0002_Rectangle3 = function() {
+	this.initialize(ss["1280x100_atlas_1"]);
+	this.gotoAndStop(7);
+}).prototype = p = new cjs.Sprite();
+
+
+
+(lib.GerberEvergreen_0001s_0003_BoydSwooshStyle01RGB = function() {
+	this.initialize(ss["1280x100_atlas_1"]);
+	this.gotoAndStop(8);
+}).prototype = p = new cjs.Sprite();
+
+
+
+(lib.GerberEvergreen_0001s_0004_BoydAutobody_GBR24054_DSC06584 = function() {
+	this.initialize(ss["1280x100_atlas_1"]);
+	this.gotoAndStop(9);
+}).prototype = p = new cjs.Sprite();
+
+
+
+(lib.Symbol7 = function(mode,startPosition,loop,reversed) {
+if (loop == null) { loop = true; }
+if (reversed == null) { reversed = false; }
+	var props = new Object();
+	props.mode = mode;
+	props.startPosition = startPosition;
+	props.labels = {};
+	props.loop = loop;
+	props.reversed = reversed;
+	cjs.MovieClip.apply(this,[props]);
+
+	// Layer_1
+	this.instance = new lib.GerberEvergreen_0001s_0001_OutperformingatEveryTouchpointinCollisionGlass();
+
+	this.timeline.addTween(cjs.Tween.get(this.instance).wait(1));
+
+	this._renderFirstFrame();
+
+}).prototype = p = new cjs.MovieClip();
+p.nominalBounds = new cjs.Rectangle(0,0,1280,100);
 
 
 (lib.Symbol6 = function(mode,startPosition,loop,reversed) {
@@ -93,16 +130,15 @@ if (reversed == null) { reversed = false; }
 	props.reversed = reversed;
 	cjs.MovieClip.apply(this,[props]);
 
-	// Layer_11
-	this.instance = new lib.lid();
-	this.instance.setTransform(-552.6,309.3,0.3232,0.3232,-15.1614);
+	// Layer_1
+	this.instance = new lib.GerberEvergreen_0001s_0000s_0000_MAKEANAPPOINTMENTTODAY();
 
 	this.timeline.addTween(cjs.Tween.get(this.instance).wait(1));
 
 	this._renderFirstFrame();
 
 }).prototype = p = new cjs.MovieClip();
-p.nominalBounds = new cjs.Rectangle(-552.6,281.3,127.80000000000001,117.19999999999999);
+p.nominalBounds = new cjs.Rectangle(0,0,1280,100);
 
 
 (lib.Symbol5 = function(mode,startPosition,loop,reversed) {
@@ -116,16 +152,15 @@ if (reversed == null) { reversed = false; }
 	props.reversed = reversed;
 	cjs.MovieClip.apply(this,[props]);
 
-	// Layer_9
-	this.instance = new lib.box();
-	this.instance.setTransform(-366,-186,0.3415,0.3414);
+	// Layer_1
+	this.instance = new lib.GerberEvergreen_0001s_0000s_0001_Rectangle2copy();
 
 	this.timeline.addTween(cjs.Tween.get(this.instance).wait(1));
 
 	this._renderFirstFrame();
 
 }).prototype = p = new cjs.MovieClip();
-p.nominalBounds = new cjs.Rectangle(-366,-186,140,93.6);
+p.nominalBounds = new cjs.Rectangle(0,0,1280,100);
 
 
 (lib.Symbol4 = function(mode,startPosition,loop,reversed) {
@@ -139,19 +174,18 @@ if (reversed == null) { reversed = false; }
 	props.reversed = reversed;
 	cjs.MovieClip.apply(this,[props]);
 
-	// Layer_7
-	this.instance = new lib.Bitmap7();
-	this.instance.setTransform(629,-335,0.6081,0.6085);
+	// Layer_1
+	this.instance = new lib.GerberEvergreen_0001s_0000s_0002_Rectangle2();
 
 	this.timeline.addTween(cjs.Tween.get(this.instance).wait(1));
 
 	this._renderFirstFrame();
 
 }).prototype = p = new cjs.MovieClip();
-p.nominalBounds = new cjs.Rectangle(629,-335,260.9,57.19999999999999);
+p.nominalBounds = new cjs.Rectangle(0,0,1280,100);
 
 
-(lib.Symbol2 = function(mode,startPosition,loop,reversed) {
+(lib.Symbol3 = function(mode,startPosition,loop,reversed) {
 if (loop == null) { loop = true; }
 if (reversed == null) { reversed = false; }
 	var props = new Object();
@@ -162,19 +196,15 @@ if (reversed == null) { reversed = false; }
 	props.reversed = reversed;
 	cjs.MovieClip.apply(this,[props]);
 
-	// Layer_3
-	this.instance = new lib.Bitmap17();
-	this.instance.setTransform(-302,-116,0.2023,0.2023);
+	// Layer_1
+	this.instance = new lib.GerberEvergreen_0001s_0000s_0003_atgerbercollisioncom();
 
-	this.instance_1 = new lib.Bitmap4();
-	this.instance_1.setTransform(-401,-127,0.5887,0.1126);
-
-	this.timeline.addTween(cjs.Tween.get({}).to({state:[{t:this.instance_1},{t:this.instance}]}).wait(1));
+	this.timeline.addTween(cjs.Tween.get(this.instance).wait(1));
 
 	this._renderFirstFrame();
 
 }).prototype = p = new cjs.MovieClip();
-p.nominalBounds = new cjs.Rectangle(-401,-127,720,37.7);
+p.nominalBounds = new cjs.Rectangle(0,0,1280,100);
 
 
 (lib.Symbol1 = function(mode,startPosition,loop,reversed) {
@@ -189,21 +219,16 @@ if (reversed == null) { reversed = false; }
 	cjs.MovieClip.apply(this,[props]);
 
 	// Layer_1
-	this.instance = new lib.Bitmap3();
-	this.instance.setTransform(-462,-114,0.4698,0.4701);
+	this.instance = new lib.GerberEvergreen_0001s_0002_Rectangle3();
 
-	this.instance_1 = new lib.Bitmap2();
-	this.instance_1.setTransform(-680,-212,1,0.2049);
+	this.instance_1 = new lib.GerberEvergreen_0001s_0003_BoydSwooshStyle01RGB();
 
-	this.instance_2 = new lib._1280x418DD();
-	this.instance_2.setTransform(-590,-185,1.5148,1.5149);
-
-	this.timeline.addTween(cjs.Tween.get({}).to({state:[{t:this.instance_2},{t:this.instance_1},{t:this.instance}]}).wait(1));
+	this.timeline.addTween(cjs.Tween.get({}).to({state:[{t:this.instance_1},{t:this.instance}]}).wait(1));
 
 	this._renderFirstFrame();
 
 }).prototype = p = new cjs.MovieClip();
-p.nominalBounds = new cjs.Rectangle(-680,-212,1370,445.1);
+p.nominalBounds = new cjs.Rectangle(0,0,1280,100);
 
 
 // stage content:
@@ -218,54 +243,110 @@ if (reversed == null) { reversed = false; }
 	props.reversed = reversed;
 	cjs.MovieClip.apply(this,[props]);
 
-	// Symbol_6
-	this.instance = new lib.Symbol6("synched",0);
-	this.instance.setTransform(1403.15,47.85,1,1,14.9979,0,0,-428.9,321.6);
-	this.instance._off = true;
+	// Layer_9
+	this.instance = new lib.GerberCR_0000s_0000_CTAPlate();
+	this.instance.setTransform(1001,-145,0.48,0.48);
 
-	this.timeline.addTween(cjs.Tween.get(this.instance).wait(30).to({_off:false},0).wait(1).to({regX:-488.7,regY:339.9,scaleX:1.0247,scaleY:1.0247,x:1150.65,y:50.05},0).wait(1).to({scaleX:1.0389,scaleY:1.0389,x:1041.5,y:50.1},0).wait(1).to({scaleX:1.0481,scaleY:1.0481,x:970.5},0).wait(1).to({scaleX:1.0546,scaleY:1.0546,x:920.65,y:50.15},0).wait(1).to({scaleX:1.0594,scaleY:1.0594,x:883.95},0).wait(1).to({scaleX:1.063,scaleY:1.063,x:856.15},0).wait(1).to({scaleX:1.0658,scaleY:1.0658,x:834.55},0).wait(1).to({scaleX:1.068,scaleY:1.068,x:817.55},0).wait(1).to({scaleX:1.0698,scaleY:1.0698,x:804.05},0).wait(1).to({scaleX:1.0712,scaleY:1.0712,x:793.3,y:50.2},0).wait(1).to({scaleX:1.0723,scaleY:1.0723,x:784.7,y:50.15},0).wait(1).to({scaleX:1.0732,scaleY:1.0732,x:777.85,y:50.2},0).wait(1).to({scaleX:1.0739,scaleY:1.0739,x:772.4},0).wait(1).to({scaleX:1.0744,scaleY:1.0744,x:768.2,y:50.15},0).wait(1).to({scaleX:1.0749,scaleY:1.0749,x:764.9},0).wait(1).to({scaleX:1.0752,scaleY:1.0752,x:762.5,y:50.2},0).wait(1).to({scaleX:1.0754,scaleY:1.0754,x:760.75},0).wait(1).to({scaleX:1.0756,scaleY:1.0756,x:759.65},0).wait(1).to({x:759,y:50.15},0).wait(1).to({regX:-428.9,regY:321.6,scaleX:1.0757,scaleY:1.0757,x:826,y:47.75},0).wait(10).to({startPosition:0},0).to({x:901},10,cjs.Ease.backIn).wait(170));
+	this.timeline.addTween(cjs.Tween.get(this.instance).wait(240));
 
-	// Symbol_5
-	this.instance_1 = new lib.Symbol5("synched",0);
-	this.instance_1.setTransform(733.8,52.4,1,1,0,0,0,-318.2,-138.3);
-	this.instance_1._off = true;
+	// Layer_11 (mask)
+	var mask = new cjs.Shape();
+	mask._off = true;
+	var mask_graphics_0 = new cjs.Graphics().p("EgsSAINIAAwZMBYlAAAIAAQZg");
+	var mask_graphics_1 = new cjs.Graphics().p("EgsSAINIAAwZMBYlAAAIAAQZg");
+	var mask_graphics_2 = new cjs.Graphics().p("EgsSAINIAAwZMBYlAAAIAAQZg");
+	var mask_graphics_3 = new cjs.Graphics().p("EgsSAINIAAwZMBYlAAAIAAQZg");
+	var mask_graphics_4 = new cjs.Graphics().p("EgsSAINIAAwZMBYlAAAIAAQZg");
+	var mask_graphics_5 = new cjs.Graphics().p("EgsSAINIAAwZMBYlAAAIAAQZg");
+	var mask_graphics_6 = new cjs.Graphics().p("EgsSAINIAAwZMBYlAAAIAAQZg");
+	var mask_graphics_7 = new cjs.Graphics().p("EgsSAINIAAwZMBYlAAAIAAQZg");
+	var mask_graphics_8 = new cjs.Graphics().p("EgsSAINIAAwZMBYlAAAIAAQZg");
+	var mask_graphics_9 = new cjs.Graphics().p("EgsSAINIAAwZMBYlAAAIAAQZg");
+	var mask_graphics_10 = new cjs.Graphics().p("EgsSAINIAAwZMBYlAAAIAAQZg");
+	var mask_graphics_11 = new cjs.Graphics().p("EgsSAINIAAwZMBYlAAAIAAQZg");
+	var mask_graphics_12 = new cjs.Graphics().p("EgsSAINIAAwZMBYlAAAIAAQZg");
+	var mask_graphics_13 = new cjs.Graphics().p("EgsSAINIAAwZMBYlAAAIAAQZg");
+	var mask_graphics_14 = new cjs.Graphics().p("EgsSAINIAAwZMBYlAAAIAAQZg");
+	var mask_graphics_15 = new cjs.Graphics().p("EgsSAINIAAwZMBYlAAAIAAQZg");
+	var mask_graphics_16 = new cjs.Graphics().p("EgsSAINIAAwZMBYlAAAIAAQZg");
+	var mask_graphics_17 = new cjs.Graphics().p("EgsSAINIAAwZMBYlAAAIAAQZg");
+	var mask_graphics_18 = new cjs.Graphics().p("EgsSAINIAAwZMBYlAAAIAAQZg");
+	var mask_graphics_19 = new cjs.Graphics().p("EgsSAINIAAwZMBYlAAAIAAQZg");
+	var mask_graphics_20 = new cjs.Graphics().p("EgsSAINIAAwZMBYlAAAIAAQZg");
+	var mask_graphics_21 = new cjs.Graphics().p("EgsSAINIAAwZMBYlAAAIAAQZg");
 
-	this.timeline.addTween(cjs.Tween.get(this.instance_1).wait(60).to({_off:false},0).to({regY:-138,scaleX:1.033,scaleY:1.033,x:686.8,y:50.85},10,cjs.Ease.backIn).wait(170));
+	this.timeline.addTween(cjs.Tween.get(mask).to({graphics:mask_graphics_0,x:277.5,y:5.6}).wait(1).to({graphics:mask_graphics_1,x:277.5,y:10.3657}).wait(1).to({graphics:mask_graphics_2,x:277.5,y:14.6779}).wait(1).to({graphics:mask_graphics_3,x:277.5,y:18.5592}).wait(1).to({graphics:mask_graphics_4,x:277.5,y:22.0324}).wait(1).to({graphics:mask_graphics_5,x:277.5,y:25.12}).wait(1).to({graphics:mask_graphics_6,x:277.5,y:27.8449}).wait(1).to({graphics:mask_graphics_7,x:277.5,y:30.2296}).wait(1).to({graphics:mask_graphics_8,x:277.5,y:32.2969}).wait(1).to({graphics:mask_graphics_9,x:277.5,y:34.0694}).wait(1).to({graphics:mask_graphics_10,x:277.5,y:35.5698}).wait(1).to({graphics:mask_graphics_11,x:277.5,y:36.8207}).wait(1).to({graphics:mask_graphics_12,x:277.5,y:37.8449}).wait(1).to({graphics:mask_graphics_13,x:277.5,y:38.665}).wait(1).to({graphics:mask_graphics_14,x:277.5,y:39.3037}).wait(1).to({graphics:mask_graphics_15,x:277.5,y:39.7837}).wait(1).to({graphics:mask_graphics_16,x:277.5,y:40.1276}).wait(1).to({graphics:mask_graphics_17,x:277.5,y:40.3581}).wait(1).to({graphics:mask_graphics_18,x:277.5,y:40.498}).wait(1).to({graphics:mask_graphics_19,x:277.5,y:40.5698}).wait(1).to({graphics:mask_graphics_20,x:277.5,y:40.5962}).wait(1).to({graphics:mask_graphics_21,x:277.5,y:40.6}).wait(219));
 
-	// Symbol_4
-	this.instance_2 = new lib.Symbol4("synched",0);
-	this.instance_2.setTransform(1106.75,54.8,0.748,0.748,0,0,0,759.4,-306.4);
+	// Layer_8
+	this.instance_1 = new lib.Symbol7("synched",0);
+	this.instance_1.setTransform(640,289,1,1,0,0,0,640,209);
+
+	var maskedShapeInstanceList = [this.instance_1];
+
+	for(var shapedInstanceItr = 0; shapedInstanceItr < maskedShapeInstanceList.length; shapedInstanceItr++) {
+		maskedShapeInstanceList[shapedInstanceItr].mask = mask;
+	}
+
+	this.timeline.addTween(cjs.Tween.get(this.instance_1).to({y:209},21,cjs.Ease.cubicOut).wait(219));
+
+	// Layer_7
+	this.instance_2 = new lib.Symbol6("synched",0);
+	this.instance_2.setTransform(329,207,1,1,0,0,0,329,196);
 	this.instance_2.alpha = 0;
 	this.instance_2._off = true;
 
-	this.timeline.addTween(cjs.Tween.get(this.instance_2).wait(90).to({_off:false},0).to({regX:759.5,scaleX:1,scaleY:1,x:1106.5,y:51.15,alpha:1},18,cjs.Ease.get(1)).wait(132));
+	this.timeline.addTween(cjs.Tween.get(this.instance_2).wait(13).to({_off:false},0).to({y:196,alpha:1},16,cjs.Ease.backOut).wait(211));
 
-	// Symbol_2
-	this.instance_3 = new lib.Symbol2("synched",0);
-	this.instance_3.setTransform(-355,141.6);
+	// Layer_6
+	this.instance_3 = new lib.Symbol5("synched",0);
+	this.instance_3.setTransform(467.4,55.15,0.1136,0.1136,0,0,0,337.9,194.9);
+	this.instance_3._off = true;
 
-	this.timeline.addTween(cjs.Tween.get(this.instance_3).to({x:320},25,cjs.Ease.circOut).wait(215));
+	this.timeline.addTween(cjs.Tween.get(this.instance_3).wait(6).to({_off:false},0).to({regX:338,regY:195,scaleX:1,scaleY:1,x:338,y:195},16,cjs.Ease.backOut).wait(218));
 
-	// Symbol_1
-	this.instance_4 = new lib.Symbol1("synched",0);
-	this.instance_4.setTransform(600,180);
+	// Layer_5
+	this.instance_4 = new lib.Symbol4("synched",0);
+	this.instance_4.setTransform(380.05,155,0.759,0.759,0,0,0,342.1,191);
+	this.instance_4._off = true;
 
-	this.timeline.addTween(cjs.Tween.get(this.instance_4).wait(240));
+	this.timeline.addTween(cjs.Tween.get(this.instance_4).wait(10).to({_off:false},0).to({regX:342,scaleX:1,scaleY:1,x:342,y:191},16,cjs.Ease.backOut).wait(214));
+
+	// Layer_4
+	this.instance_5 = new lib.Symbol3("synched",0);
+	this.instance_5.setTransform(640,178,1,1,0,0,0,640,209);
+	this.instance_5._off = true;
+
+	this.timeline.addTween(cjs.Tween.get(this.instance_5).wait(21).to({_off:false},0).to({y:209},13,cjs.Ease.quartOut).wait(206));
+
+	// Layer_3
+	this.instance_6 = new lib.GerberEvergreen_0001s_0000_Gerber_Standard_White_RedSwoosh_RGB();
+
+	this.timeline.addTween(cjs.Tween.get(this.instance_6).wait(240));
+
+	// Layer_2
+	this.instance_7 = new lib.Symbol1("synched",0);
+	this.instance_7.setTransform(640,209,1,1,0,0,0,640,209);
+
+	this.timeline.addTween(cjs.Tween.get(this.instance_7).wait(240));
+
+	// Layer_1
+	this.instance_8 = new lib.GerberEvergreen_0001s_0004_BoydAutobody_GBR24054_DSC06584();
+
+	this.timeline.addTween(cjs.Tween.get(this.instance_8).wait(240));
 
 	this._renderFirstFrame();
 
 }).prototype = p = new lib.AnMovieClip();
-p.nominalBounds = new cjs.Rectangle(-116,18,1510.4,395.1);
+p.nominalBounds = new cjs.Rectangle(597.6,-95,752.6,206);
 // library properties:
 lib.properties = {
-	id: '12F0CBE7016F4FBAA1D11564ED923E04',
+	id: 'B9CCB321B2F54D4EBF7252AF6D567D34',
 	width: 1280,
 	height: 100,
 	fps: 30,
 	color: "#FFFFFF",
 	opacity: 1.00,
 	manifest: [
-		{src:"images/Bitmap17.png", id:"Bitmap17"},
 		{src:"images/1280x100_atlas_1.png", id:"1280x100_atlas_1"}
 	],
 	preloads: []
@@ -304,7 +385,7 @@ an.bootstrapCallback=function(fnCallback) {
 };
 
 an.compositions = an.compositions || {};
-an.compositions['12F0CBE7016F4FBAA1D11564ED923E04'] = {
+an.compositions['B9CCB321B2F54D4EBF7252AF6D567D34'] = {
 	getStage: function() { return exportRoot.stage; },
 	getLibrary: function() { return lib; },
 	getSpriteSheet: function() { return ss; },
